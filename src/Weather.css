@@ -1,0 +1,111 @@
+body{
+    background-color:#E6E6FA;
+}
+.Weather{
+    place-self: center;
+    padding: 40px;
+    border-radius: 20px;
+    background-image: linear-gradient(45deg, #500ae4, #2f4680);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    padding: 40px 40px 70px;
+}
+.details{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.search-container{
+    position: relative;
+    width: 300px;
+}
+
+.search-box{
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.search-icon{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    cursor: pointer;
+}
+.weather-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.temp{
+    font-size: 40px;
+    color: white;
+    margin: 10px 0; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.location{
+    font-size: 24px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.weather-details{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+} 
+.weather-details .humidity-icon{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+}
+.weather-details .humidity-icon span{
+    display: block;
+    font-size: 14px;
+}
+.humidity-icon{
+    width: 26px;
+}
+.humidity-value{
+    display:block;
+    align-items:flex-start;
+    gap:12px;
+    font-size:15px;
+}
+.humidity-value p,
+.wind-value p{
+    margin: 0;
+    font-size: 20px;
+    color: white;
+}
+.humidity-value span,
+.wind-value span{
+    margin: 0;
+    font-size: 14px;
+    color: white;
+}
+.humidity-icon{
+    flex-shrink: 0;
+}
+.error-msg{
+  text-align: center;
+  color: #ff6b6b;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
